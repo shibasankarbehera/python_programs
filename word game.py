@@ -1,4 +1,4 @@
-word = "python"
+word = "shiba"
 guesses = ""
 attempts = 6
 
